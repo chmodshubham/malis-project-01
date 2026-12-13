@@ -69,7 +69,7 @@ The notebook imports by plain name, so all these files must stay in one folder.
 | `fishing_log_kumarsh.json`  | Game log of Shubham Kumar                 |
 | `fishing_log_kanakara.json` | Game log of Adhitya                       |
 | `report.pdf`                | The report                                |
-| `malis_project01.pdf`       | The assignment handout                    |
+| `MALIS_Project1_statement.pdf` | The assignment handout                 |
 
 > [!NOTE]
 > Every result is reproducible. The notebook evaluates each agent on fixed bay seeds
